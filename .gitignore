@@ -1,0 +1,10 @@
+node_modules
+client/node_modules
+client/dist
+.env
+.env.*
+!.env.example
+.vercel
+heros/
+supabase/reset-other-app.sql
+supabase/cleanup-first-run.sql
